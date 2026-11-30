@@ -1,0 +1,175 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R 5 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 6 0 R /F2 7 0 R >> >> /Contents 8 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 6 0 R /F2 7 0 R >> >> /Contents 9 0 R >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 6 0 R /F2 7 0 R >> >> /Contents 10 0 R >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+8 0 obj
+<< /Length 953 >>
+stream
+BT
+/F2 22 Tf
+40 760 Td
+(InteraOne x The Marketing Factory) Tj
+/F1 11 Tf
+0 -30 Td
+(Ponytail / YAGNI Assessment and Fit Proposal) Tj
+0 -18 Td
+(Prepared by Mira Solis, Head of Growth and Client Strategy, nimbuztech) Tj
+0 -16 Td
+(30 November 2026) Tj
+0 -16 Td
+(Source: github.com/InteraOne/InteraOne, README, LICENSE, root tree) Tj
+/F2 13 Tf
+0 -34 Td
+(DECISION AT A GLANCE) Tj
+/F1 11 Tf
+0 -22 Td
+(DO NOT integrate InteraOne into the factory core. YAGNI it.) Tj
+0 -18 Td
+(Keep it on the shelf as a demand-gated, white-label support-desk service.) Tj
+0 -18 Td
+(Connect it with one signal webhook, never as a second orchestrator.) Tj
+/F2 13 Tf
+0 -34 Td
+(Verified facts) Tj
+/F1 10 Tf
+0 -20 Td
+($0 per resolution claimed vs Intercom $0.99 and Zendesk up to $2) Tj
+0 -16 Td
+(Five apps: gateway, console, agent, worker, launcher) Tj
+0 -16 Td
+(Apache 2.0 core; /ee is a separate Enterprise License) Tj
+0 -16 Td
+(TypeScript / pnpm / turbo / Docker / make all) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Length 1172 >>
+stream
+BT
+/F2 15 Tf
+40 760 Td
+(1. What InteraOne actually is) Tj
+/F1 10.5 Tf
+0 -22 Td
+(Open-source agentic helpdesk: embeddable widget, API gateway, AI agent) Tj
+0 -15 Td
+(that orchestrates LLMs, async worker, and admin console.) Tj
+0 -15 Td
+(Positioned as a per-resolution-cost alternative to Intercom and Zendesk.) Tj
+/F2 13 Tf
+0 -30 Td
+(2. Four fit options scored) Tj
+/F1 10.5 Tf
+0 -20 Td
+(A. White-label support desk, new service line: fit 7/10, effort medium) Tj
+0 -15 Td
+(KEEP as separate productised service, demand-gated) Tj
+0 -15 Td
+(B. Retention station 8.5: fit 5/10, effort high. YAGNI - skills cover it) Tj
+0 -15 Td
+(C. Intake channel via launcher: fit 4/10. YAGNI - G8 webhook intake) Tj
+0 -15 Td
+(D. Core orchestrator replacement: fit 2/10. REJECT - duplicate brain) Tj
+/F2 13 Tf
+0 -30 Td
+(3. Ponytail / YAGNI review) Tj
+/F1 10.5 Tf
+0 -20 Td
+(Can it be deleted? Yes for factory - no KPI depends on ticket resolution) Tj
+0 -15 Td
+(Can it be simplified? Yes - one webhook into INTAKE and RETRO) Tj
+0 -15 Td
+(Replaced with what we have? Yes - CATALYST, skills, knowledge base) Tj
+0 -15 Td
+(One line instead of fifty? Yes - one webhook is the whole integration) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Length 1338 >>
+stream
+BT
+/F2 15 Tf
+40 760 Td
+(4. Minimal architecture if demand is proven) Tj
+/F1 10.5 Tf
+0 -22 Td
+(Deploy standalone and self-hosted in the client own infrastructure) Tj
+0 -15 Td
+(Use Apache 2.0 core only; skip /ee without a commercial license) Tj
+0 -15 Td
+(One interface: gateway webhook into INTAKE and RETRO, no shared DB) Tj
+0 -15 Td
+(Apply brand-kit, compliance gate and TALE / ECHO / CITE gates) Tj
+0 -15 Td
+(Human approval before any published reply; veto stays active) Tj
+/F2 13 Tf
+0 -30 Td
+(5. Risk register) Tj
+/F1 10.5 Tf
+0 -20 Td
+(Second orchestrator conflicts with CATALYST - high) Tj
+0 -15 Td
+(/ee licensing and trademark limits on rebranding - high) Tj
+0 -15 Td
+(Zero-dollar resolution ignores LLM and infra cost - medium) Tj
+0 -15 Td
+(support transcripts contain PII - high) Tj
+/F2 13 Tf
+0 -30 Td
+(6. Decision and revisit triggers) Tj
+/F1 10.5 Tf
+0 -20 Td
+(Decision: YAGNI the factory integration. Log deferral in ponytail ledger) Tj
+0 -15 Td
+(Trigger: three or more client enquiries in 90 days) Tj
+0 -15 Td
+(Trigger: signed managed-support retainer with real margin case) Tj
+0 -15 Td
+(30-day plan: audit, spike, then go or no-go with KPI evidence) Tj
+/F2 10 Tf
+0 -30 Td
+(Vendor pricing and latency are claims, not guarantees.) Tj
+/F1 9 Tf
+0 -15 Td
+(show me the funnel, not the follower count - we ship, then we measure) Tj
+ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000263 00000 n 
+0000000399 00000 n 
+0000000536 00000 n 
+0000000606 00000 n 
+0000000681 00000 n 
+0000001684 00000 n 
+0000002907 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+4297
+%%EOF
