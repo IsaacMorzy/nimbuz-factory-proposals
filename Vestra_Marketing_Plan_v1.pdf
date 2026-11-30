@@ -1,0 +1,188 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R 5 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 6 0 R /F2 7 0 R >> >> /Contents 8 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 6 0 R /F2 7 0 R >> >> /Contents 9 0 R >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 6 0 R /F2 7 0 R >> >> /Contents 10 0 R >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+8 0 obj
+<< /Length 1504 >>
+stream
+BT
+/F2 20 Tf
+40 760 Td
+(Vestra - Improved Marketing Plan v1) Tj
+/F1 10 Tf
+0 -24 Td
+(Prepared by Mira Solis, Head of Growth and Client Strategy, nimbuztech) Tj
+0 -15 Td
+(Draft - 30 November 2026 - status: NEEDS INPUT before client delivery) Tj
+/F2 14 Tf
+0 -34 Td
+(0. Honest scope of this draft) Tj
+/F1 10 Tf
+0 -20 Td
+(No existing Vestra plan or brief was found in any accessible source.) Tj
+0 -15 Td
+(This is a fresh factory-standard plan, not an edit of a prior document.) Tj
+0 -15 Td
+(Client-specific facts are marked [NEEDS INPUT: ...] and must be filled) Tj
+0 -15 Td
+(before this goes to the client. Nothing below is invented as fact.) Tj
+/F2 14 Tf
+0 -34 Td
+(1. Strategic intent) Tj
+/F1 10 Tf
+0 -20 Td
+(North-star: qualified enquiries, not follower count, not rankings.) Tj
+0 -15 Td
+(Rankings and reach are means; enquiries and revenue are the goal.) Tj
+0 -15 Td
+(One accountable partner, four pillars: Acquisition, Conversion,) Tj
+0 -15 Td
+(Retention, Operations.) Tj
+0 -18 Td
+([NEEDS INPUT: sector, geographies, ICP, product or service, AOV,] Tj
+0 -15 Td
+(sales cycle, current site, current channels, monthly budget, brand kit.) Tj
+/F2 14 Tf
+0 -34 Td
+(2. Situation and objective) Tj
+/F1 10 Tf
+0 -20 Td
+(Objective template: grow qualified enquiries by X percent in 90 days) Tj
+0 -15 Td
+(at CPA at or below Y, with ROAS at or above 2.0 by day 90.) Tj
+0 -15 Td
+([NEEDS INPUT: X, Y, baseline enquiries, baseline CPA, baseline ROAS.]) Tj
+0 -15 Td
+(No ranking or performance outcome is guaranteed.) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Length 1319 >>
+stream
+BT
+/F2 14 Tf
+40 760 Td
+(3. Funnel plan - four pillars) Tj
+/F1 10 Tf
+0 -22 Td
+(A1 Acquisition: technical and local SEO, competitor teardown, keyword) Tj
+0 -15 Td
+(briefs, organic social via Postiz, paid search and paid social via AdKit.) Tj
+0 -15 Td
+(White-hat only: no purchased links, no astroturfing, robots.txt obeyed.) Tj
+0 -18 Td
+(B2 Conversion: landing page and tracking spec, conversion copy variants,) Tj
+0 -15 Td
+(CRO A/B backlog, lead scoring and routing rules.) Tj
+0 -18 Td
+(C3 Retention: lifecycle email, n8n automation, review response,) Tj
+0 -15 Td
+(community plan, consented SMS with quiet hours.) Tj
+0 -18 Td
+(D4 Operations: brand kit, quarterly plan and work orders, weekly) Tj
+0 -15 Td
+(analytics digest, compliance gate, channel spend model.) Tj
+/F2 14 Tf
+0 -34 Td
+(4. Channel and budget model) Tj
+/F1 10 Tf
+0 -20 Td
+(Phase 1 audit and setup; Phase 2 build; Phase 3 scale; then retainer.) Tj
+0 -15 Td
+(Allocate by intent: capture existing demand first, then create demand.) Tj
+0 -15 Td
+(E9 paid guardrails: ROAS at least 2.0, CPA at most 50, CTR at least 0.01,) Tj
+0 -15 Td
+(CVR at least 0.02. E1 organic guardrail: CTR at least 0.02.) Tj
+0 -15 Td
+([NEEDS INPUT: budget, currency, current channel split, margins.]) Tj
+0 -18 Td
+(Quote in client currency: USD global, INR India, AUD AU, GBP UK.) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Length 1319 >>
+stream
+BT
+/F2 14 Tf
+40 760 Td
+(5. Thirty-day roadmap) Tj
+/F1 10 Tf
+0 -22 Td
+(Days 1-7: intake, brand kit, ICP, baseline analytics, technical audit.) Tj
+0 -15 Td
+(Days 8-14: keyword set, competitor teardown, copy variants, page build.) Tj
+0 -15 Td
+(Days 15-21: creative drafts, organic and paid, compliance and brand gates.) Tj
+0 -15 Td
+(Days 22-30: publish drafts, human approval, first weekly digest.) Tj
+/F2 14 Tf
+0 -34 Td
+(6. Metrics and reporting) Tj
+/F1 10 Tf
+0 -20 Td
+(Weekly during launch, monthly after. Metrics: enquiries, CPA, ROAS,) Tj
+0 -15 Td
+(rankings by locality, sign-ups. Client owns all accounts and credentials.) Tj
+0 -15 Td
+(NDA available, white-label templates, milestone payments, build warranty.) Tj
+0 -15 Td
+(Sales closing: ICP learning, trigger prospecting, value pricing, call) Tj
+0 -15 Td
+(analysis, suppression, webhook intake - dry-run by default.) Tj
+/F2 14 Tf
+0 -34 Td
+(7. Governance and next action) Tj
+/F1 10 Tf
+0 -20 Td
+(Eight auditor gates plus veto items; any veto blocks publish. Human) Tj
+0 -15 Td
+(approval required before anything goes live. Ponytail reviews each station.) Tj
+0 -15 Td
+(Blocked until the NEEDS INPUT fields above are supplied. Then re-run) Tj
+0 -15 Td
+(this plan through the factory and issue v2.) Tj
+/F2 10 Tf
+0 -34 Td
+(we ship, then we measure, then we close.) Tj
+ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000263 00000 n 
+0000000399 00000 n 
+0000000536 00000 n 
+0000000606 00000 n 
+0000000681 00000 n 
+0000002236 00000 n 
+0000003606 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+4977
+%%EOF
