@@ -1,0 +1,36 @@
+BT
+/F2 22 Tf
+40 760 Td
+(InteraOne x The Marketing Factory) Tj
+/F1 11 Tf
+0 -30 Td
+(Ponytail / YAGNI Assessment and Fit Proposal) Tj
+0 -18 Td
+(Prepared by Mira Solis, Head of Growth and Client Strategy, nimbuztech) Tj
+0 -16 Td
+(30 November 2026) Tj
+0 -16 Td
+(Source: github.com/InteraOne/InteraOne, README, LICENSE, root tree) Tj
+/F2 13 Tf
+0 -34 Td
+(DECISION AT A GLANCE) Tj
+/F1 11 Tf
+0 -22 Td
+(DO NOT integrate InteraOne into the factory core. YAGNI it.) Tj
+0 -18 Td
+(Keep it on the shelf as a demand-gated, white-label support-desk service.) Tj
+0 -18 Td
+(Connect it with one signal webhook, never as a second orchestrator.) Tj
+/F2 13 Tf
+0 -34 Td
+(Verified facts) Tj
+/F1 10 Tf
+0 -20 Td
+($0 per resolution claimed vs Intercom $0.99 and Zendesk up to $2) Tj
+0 -16 Td
+(Five apps: gateway, console, agent, worker, launcher) Tj
+0 -16 Td
+(Apache 2.0 core; /ee is a separate Enterprise License) Tj
+0 -16 Td
+(TypeScript / pnpm / turbo / Docker / make all) Tj
+ET

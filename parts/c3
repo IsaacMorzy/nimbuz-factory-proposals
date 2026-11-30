@@ -1,0 +1,46 @@
+BT
+/F2 15 Tf
+40 760 Td
+(4. Minimal architecture if demand is proven) Tj
+/F1 10.5 Tf
+0 -22 Td
+(Deploy standalone and self-hosted in the client own infrastructure) Tj
+0 -15 Td
+(Use Apache 2.0 core only; skip /ee without a commercial license) Tj
+0 -15 Td
+(One interface: gateway webhook into INTAKE and RETRO, no shared DB) Tj
+0 -15 Td
+(Apply brand-kit, compliance gate and TALE / ECHO / CITE gates) Tj
+0 -15 Td
+(Human approval before any published reply; veto stays active) Tj
+/F2 13 Tf
+0 -30 Td
+(5. Risk register) Tj
+/F1 10.5 Tf
+0 -20 Td
+(Second orchestrator conflicts with CATALYST - high) Tj
+0 -15 Td
+(/ee licensing and trademark limits on rebranding - high) Tj
+0 -15 Td
+(Zero-dollar resolution ignores LLM and infra cost - medium) Tj
+0 -15 Td
+(support transcripts contain PII - high) Tj
+/F2 13 Tf
+0 -30 Td
+(6. Decision and revisit triggers) Tj
+/F1 10.5 Tf
+0 -20 Td
+(Decision: YAGNI the factory integration. Log deferral in ponytail ledger) Tj
+0 -15 Td
+(Trigger: three or more client enquiries in 90 days) Tj
+0 -15 Td
+(Trigger: signed managed-support retainer with real margin case) Tj
+0 -15 Td
+(30-day plan: audit, spike, then go or no-go with KPI evidence) Tj
+/F2 10 Tf
+0 -30 Td
+(Vendor pricing and latency are claims, not guarantees.) Tj
+/F1 9 Tf
+0 -15 Td
+(show me the funnel, not the follower count - we ship, then we measure) Tj
+ET

@@ -1,0 +1,38 @@
+BT
+/F2 15 Tf
+40 760 Td
+(1. What InteraOne actually is) Tj
+/F1 10.5 Tf
+0 -22 Td
+(Open-source agentic helpdesk: embeddable widget, API gateway, AI agent) Tj
+0 -15 Td
+(that orchestrates LLMs, async worker, and admin console.) Tj
+0 -15 Td
+(Positioned as a per-resolution-cost alternative to Intercom and Zendesk.) Tj
+/F2 13 Tf
+0 -30 Td
+(2. Four fit options scored) Tj
+/F1 10.5 Tf
+0 -20 Td
+(A. White-label support desk, new service line: fit 7/10, effort medium) Tj
+0 -15 Td
+(KEEP as separate productised service, demand-gated) Tj
+0 -15 Td
+(B. Retention station 8.5: fit 5/10, effort high. YAGNI - skills cover it) Tj
+0 -15 Td
+(C. Intake channel via launcher: fit 4/10. YAGNI - G8 webhook intake) Tj
+0 -15 Td
+(D. Core orchestrator replacement: fit 2/10. REJECT - duplicate brain) Tj
+/F2 13 Tf
+0 -30 Td
+(3. Ponytail / YAGNI review) Tj
+/F1 10.5 Tf
+0 -20 Td
+(Can it be deleted? Yes for factory - no KPI depends on ticket resolution) Tj
+0 -15 Td
+(Can it be simplified? Yes - one webhook into INTAKE and RETRO) Tj
+0 -15 Td
+(Replaced with what we have? Yes - CATALYST, skills, knowledge base) Tj
+0 -15 Td
+(One line instead of fifty? Yes - one webhook is the whole integration) Tj
+ET
